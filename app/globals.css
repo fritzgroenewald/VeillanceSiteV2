@@ -291,25 +291,29 @@ section { padding: 84px 0; }
 .car-dots button.active { background: var(--chameleon); width: 30px; border-radius: 6px; }
 
 @media (max-width: 760px) {
-  /* Mobile: stack a clean, full (uncropped) photo on top, wording below on navy */
-  .hero-carousel { height: clamp(600px, 88vh, 720px); }
-  .slide { flex-direction: column; align-items: stretch; }
+  /* Mobile: compact full-bleed photo strip on top, wording below on navy.
+     The photo fills the full screen width (no navy strips) and its height
+     follows the slide images' own ~3:1 ratio, so nothing is squashed. */
+  .hero-carousel { height: clamp(500px, 84vh, 580px); }
+  .slide { flex-direction: column; align-items: stretch; justify-content: flex-start; }
   .slide-img {
     position: relative; inset: auto;
-    flex: 0 0 260px; height: 260px;
-    background-size: contain;          /* show the whole photo, never cropped */
-    background-repeat: no-repeat;
+    width: 100%; flex: none;
+    aspect-ratio: 1168 / 386;          /* the slides' native ratio = compact strip */
+    height: auto;
+    background-size: cover;            /* fill edge-to-edge, no navy strips, keeps ratio */
     background-position: center;
-    background-color: var(--navy-deep); /* any letterbox space blends into navy */
+    background-color: var(--navy-deep);
     transform: none;
   }
   .slide.active .slide-img { transform: none; }  /* no Ken-Burns zoom on mobile */
   .slide-overlay { display: none; }              /* no fade over the photo */
   .slide-content {
     flex: 1 1 auto;
-    display: flex; flex-direction: column; justify-content: center;
+    display: flex; flex-direction: column; justify-content: flex-start;
     text-align: center;
-    padding-top: 22px; padding-bottom: 46px;
+    padding-top: 14px;                /* one line of space below the photo (minimum) */
+    padding-bottom: 40px;
   }
   .slide-content h1 { max-width: none; }
   .slide-content p { margin-left: auto; margin-right: auto; max-width: none; }
