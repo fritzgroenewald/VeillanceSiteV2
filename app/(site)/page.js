@@ -154,7 +154,7 @@ export default function HomePage() {
             <div className="quote-card">
               <div className="stars">★★★★★</div>
               <p>&quot;Veillance ran cameras across both my grain sites — even the bins fifteen miles down the road — and beamed it all back to a screen in my office. Now I can watch trucks load and unload and see the second anyone pulls in, across the whole operation, without leaving my desk. Clean, professional work, no monthly bill since I own it outright, and it hasn&apos;t gone down once.&quot;</p>
-              <div className="who">Matt Metzger &mdash; Metzger Family Farms<span style={{ display: 'block', fontWeight: 400, color: 'var(--text-muted)', fontSize: '0.85rem', marginTop: '3px' }}>Farmer &amp; grain operator &middot; Scott City, KS</span></div>
+              <div className="who">Grain &amp; feedlot operator<span style={{ display: 'block', fontWeight: 400, color: 'var(--text-muted)', fontSize: '0.85rem', marginTop: '3px' }}>Verified customer &middot; Scott City, KS &middot; name withheld on request</span></div>
             </div>
             <div className="quote-card">
               <div className="stars">★★★★★</div>
