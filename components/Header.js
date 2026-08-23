@@ -38,7 +38,6 @@ export default function Header() {
         <div className="nav-right">
           <a href="tel:+16208748375" className="nav-phone">620-874-8375</a>
           <Link href="/quote" className="btn btn-primary" style={{ padding: '11px 20px' }}>Get a Quote</Link>
-          <Link href="/login" target="_blank" rel="noopener" className="nav-login">Login</Link>
           <button
             className="nav-toggle"
             aria-label="Menu"
