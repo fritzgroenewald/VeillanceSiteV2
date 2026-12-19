@@ -12,7 +12,9 @@ export const metadata = {
   },
   description:
     'Commercial-grade security cameras, Ajax alarm systems with no monthly fees, and smart automation for businesses and homes in Garden City and southwest Kansas.',
-  icons: { icon: '/assets/img/favicon-32.png', apple: '/assets/img/apple-touch-icon.png' },
+  icons: { icon: '/assets/img/favicon-32.png?v=3', apple: '/assets/img/app-icon-apple.png?v=3' },   // ?v: new icons with the WEB pill, not an old cached copy
+  manifest: '/manifest.webmanifest',
+  appleWebApp: { capable: true, title: 'Veillance' },
   openGraph: {
     title: 'Veillance Security & Electronics | Camera Experts in Garden City, KS',
     description:
@@ -22,6 +24,8 @@ export const metadata = {
     images: ['/assets/img/logo-fullcolor.png'],
   },
 };
+
+export const viewport = { themeColor: '#FFFFFF' };
 
 export default function RootLayout({ children }) {
   return (
